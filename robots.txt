@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alejandromatososorio-code.github.io/Mi-web-corporativa/sitemap.xml
